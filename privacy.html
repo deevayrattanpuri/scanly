@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scanly — Privacy Policy</title>
+<style>
+  :root { --ink:#0E0F12; --paper:#F3F2EC; --muted:#6B6A64; --lime:#C8F25A; --line:#E2E0D8; }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--paper); color:var(--ink);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 22px 96px; }
+  h1 { font-size:40px; letter-spacing:-1.4px; line-height:1.05; margin:0 0 8px; }
+  h2 { font-size:21px; letter-spacing:-0.4px; margin:38px 0 10px; }
+  .date { color:var(--muted); font-size:14px; margin-bottom:34px; }
+  .lede { font-size:18px; }
+  table { border-collapse:collapse; width:100%; margin:14px 0; font-size:15px; }
+  th,td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-weight:700; }
+  code { background:#E9E8E0; padding:1px 5px; border-radius:4px; font-size:14px; }
+  .key { background:var(--lime); display:inline-block; padding:2px 8px; border-radius:6px;
+         font-weight:700; font-size:13px; letter-spacing:.02em; }
+  a { color:var(--ink); }
+  footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--line);
+           color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="date">Scanly · Last updated 24 December 2026</p>
+
+  <p class="lede">Scanly reads QR codes and barcodes. The short version: what your
+  camera sees stays on your phone, and your scan history never leaves it.</p>
+
+  <h2>What the camera does</h2>
+  <p>The camera is used only to detect a code in the live preview. Frames are processed
+  on the device as they arrive and are not recorded, stored, or uploaded. Scanly has no
+  server that receives images, and no image you scan is ever transmitted anywhere.</p>
+  <p>If you pick a photo from your gallery to read a code from, that photo is decoded on
+  the device in the same way and is not uploaded.</p>
+
+  <h2>Your history</h2>
+  <p>Codes you scan and codes you create are saved on your device so you can find them
+  again. They are not synced, backed up to us, or sent anywhere. Clearing the history in
+  Settings, or uninstalling Scanly, deletes them. We cannot recover them for you, because
+  we never had them.</p>
+
+  <h2>The one lookup that leaves your device</h2>
+  <p>When you scan a retail product barcode (an EAN or UPC — the digits printed on
+  packaging), Scanly sends <em>only that number</em> to
+  <a href="https://world.openfoodfacts.org/">Open Food Facts</a>, a public product
+  database, to show you a product name instead of a bare number. The request carries no
+  account, no device identifier, and no other data.</p>
+  <p>Nothing else is ever sent. A web address, Wi-Fi password, contact card, phone
+  number, calendar event, or plain text that you scan is never transmitted — the app
+  checks that a payload is a plain barcode number before any request is made.</p>
+
+  <h2>Link safety</h2>
+  <p>When you scan a web address, Scanly checks it for common phishing patterns
+  <em>on your device</em> — lookalike domains, deceptive subdomains, suspicious paths.
+  This check makes no network request and sends the address nowhere.</p>
+
+  <h2>Services Scanly uses</h2>
+  <table>
+    <tr><th>Service</th><th>What it receives</th><th>Why</th></tr>
+    <tr>
+      <td>Google AdMob</td>
+      <td>Your device's advertising ID and general device information, when ads are shown</td>
+      <td>To show ads in the free version. Ads are removed entirely by Scanly Pro.</td>
+    </tr>
+    <tr>
+      <td>Google Play Billing / RevenueCat</td>
+      <td>Purchase and subscription status</td>
+      <td>To sell Pro and to restore it on a new device. Scanly never sees your card details.</td>
+    </tr>
+    <tr>
+      <td>Mixpanel</td>
+      <td>Anonymous usage events — which features are used, how often</td>
+      <td>To understand which parts of the app are worth improving.</td>
+    </tr>
+    <tr>
+      <td>Open Food Facts</td>
+      <td>A product barcode number, only when you scan one</td>
+      <td>To show a product name.</td>
+    </tr>
+  </table>
+
+  <p>The usage events sent to Mixpanel come from a fixed list built into the app. No event
+  carries the content of anything you scanned or created — not a web address, not a Wi-Fi
+  password, not a phone number. The app is written so that free text cannot be attached to
+  an event at all.</p>
+
+  <h2>What we never collect</h2>
+  <p>No account. No sign-in. No name, email address, or phone number. No contacts. No
+  location. No photos. No scan contents.</p>
+
+  <h2>Children</h2>
+  <p>Scanly is not directed at children under 13 and does not knowingly collect personal
+  information from them.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Ads:</strong> buy Pro to remove them, or reset your advertising ID in
+      Android Settings → Privacy → Ads. Where the law asks for your consent, such as in
+      Europe and the UK, you can change your answer in Settings → Ad privacy choices.</li>
+    <li><strong>History:</strong> clear it any time in Settings, or turn off saving
+      altogether so nothing is kept.</li>
+    <li><strong>Everything:</strong> uninstalling Scanly removes all its data from your
+      device.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes in a way that affects what is collected, the updated date at
+  the top will change and the new version will be published here before the change ships.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:deevayrattanpuri@gmail.com">deevayrattanpuri@gmail.com</a></p>
+
+  <footer>
+    Scanly · <a href="terms.html">Terms of Service</a> ·
+    <a href="delete-account.html">Data deletion</a>
+  </footer>
+</main>
+</body>
+</html>
